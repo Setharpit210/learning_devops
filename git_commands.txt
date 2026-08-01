@@ -4,3 +4,8 @@ git add testing.py
 git commit -m "message"
 git restore testing.py
 git rm --cached testing.py
+git remote add origin https://github.com/Setharpit210/learning_devops.git
+remote -v
+remote set-url origin https://token@github.com/Setharpit210/learning_devops.git
+git push origin master
+git clone https://github.com/Setharpit210/learning_devops.git
