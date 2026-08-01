@@ -9,3 +9,4 @@ remote -v
 remote set-url origin https://token@github.com/Setharpit210/learning_devops.git
 git push origin master
 git clone https://github.com/Setharpit210/learning_devops.git
+i am doing some changes to learn github
