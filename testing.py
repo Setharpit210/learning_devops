@@ -1,0 +1,1 @@
+print("helo dosto kaise hai aap log")
